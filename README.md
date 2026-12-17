@@ -1,9 +1,12 @@
 # Customer-Analysis-and-Segmentation
-Converted my colab network of the detailed analysis and unsupervissed ml clustering into an end to end platform.
-Based on the analysis, clustering and segmentation I have produced new features and relevant reccommendations. 
-Streamlit Dashboard to give the final visual of this project 
 
-Back End - FastAPI
-Front End - Steamlit 
+transformed my Google Colab based analytical workflow into an end-to-end machine learning platform.
 
+used detailed exploratory analysis, unsupervised machine learning, clustering, and customer segmentation to engineer meaningful features and generate actionable, data-driven recommendations.
 
+developed an interactive Streamlit dashboard to visualize insights, clustering results, customer segments, and personalized recommendations.
+
+Tech Stack:
+Backend: FastAPI
+Frontend: Streamlit
+Machine Learning: Unsupervised Learning, Clustering & Segmentation
